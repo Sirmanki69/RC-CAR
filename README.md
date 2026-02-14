@@ -54,7 +54,7 @@ To zmniejszy siłę skrętu np. w prawo
 **Sygnał IR od pilota jest obsługiwany protokołem** `NEC infrared`
 
 Odbiornik IR należy podłączyć w poniższy sposób:
-```C
+```
 VCC → 5V
 GND → GND
 OUT → D2
