@@ -40,7 +40,7 @@ Autko jest zdalnie sterowane pilotem do telewizora
 Szybkie rozwiązanie na to jest w pliku `motor_control.h`
 
 Należy ustawić wartość `1` zmiennym:
-```
+```C
 MOTOR_LEFT_INVERT
 MOTOR_RIGHT_INVERT
 ```
@@ -54,7 +54,7 @@ To zmniejszy siłę skrętu np. w prawo
 **Sygnał IR od pilota jest obsługiwany protokołem** `NEC infrared`
 
 Odbiornik IR należy podłączyć w poniższy sposób:
-```
+```C
 VCC → 5V
 GND → GND
 OUT → D2
@@ -70,7 +70,7 @@ Wtedy należy:
 3. Naciskać przyciski pilota
 4. Odczytać komendy z terminala
 Otrzymane linijki będą wyglądać w taki sposób:
-```
+```C
 IR addr=0x00FF cmd=0x18
 IR addr=0x00FF cmd=0x52 R
 ```
@@ -78,7 +78,7 @@ IR addr=0x00FF cmd=0x52 R
 - `R` oznacza powtarzanie komendy (przytrzymanie przycisku), program to obsługuje i można to zignorować.
 
 `main.c` zawiera definicje `CMD_` tego typu:
-```
+```C
 #define CMD_FORWARD   0x00
 #define CMD_BACKWARD  0x00
 #define CMD_LEFT      0x00
@@ -94,7 +94,7 @@ Kod jest napisany modularnie i wszystkie ważne wartości są zamknięte w defin
 >Informacja dla Contributor'ów
 >**Nie pushujcie prosze .vscode na repo, bo wtedy klonujacy/pullujacy bedzie mial wasz config sciezek do kompilatora i bedzie musial go znowu ustawiac pod siebie**<br>
 >*Zeby zmiany w configu sie nie pokazywaly w source control to wpiszcie to w terminal:*
-```
+```C
     git update-index --skip-worktree .\.vscode\c_cpp_properties.json
 ```
 
