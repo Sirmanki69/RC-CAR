@@ -41,8 +41,8 @@ Szybkie rozwiązanie na to jest w pliku `motor_control.h`
 
 Należy ustawić wartość `1` zmiennym:
 ```C
-MOTOR_LEFT_INVERT
-MOTOR_RIGHT_INVERT
+MOTOR_LEFT_INVERT = 1
+MOTOR_RIGHT_INVERT = 1
 ```
 
 ### Autko ściąga w bok?
