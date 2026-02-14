@@ -36,7 +36,7 @@ Mostek H 6 - 27 V
 ## Sterowanie
 Autko jest zdalnie sterowane pilotem do telewizora
 
-### Autko skręca na odwrót?
+### Autko jedzie "tył na przód" ?
 Szybkie rozwiązanie na to jest w pliku `motor_control.h`
 
 Należy ustawić wartość `1` zmiennym:
