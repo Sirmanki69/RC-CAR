@@ -65,11 +65,10 @@ OUT → D2
 
 ### Co jak nie zna się własnych komend pilota?
 Wtedy należy:
-1. Ustanowić połączenie na porcie szeregowym
-2. Włączyć program
-3. Otworzyć `Serial Monitor / PuTTY` na porcie `115200`
-4. Naciskać przyciski pilota
-
+1. Podłączyć płytkę do komputera (USB)
+2. Otworzyć `Serial Monitor / PuTTY` na porcie `115200`
+3. Naciskać przyciski pilota
+4. Odczytać komendy z terminala
 Otrzymane linijki będą wyglądać w taki sposób:
 ```
 IR addr=0x00FF cmd=0x18
