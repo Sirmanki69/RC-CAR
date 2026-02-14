@@ -8,9 +8,9 @@
 #include "motor_control.h"
 
 // ====== PIN LED (Arduino D13) ======
-#define LED_DDR  DDRB
-#define LED_PORT PORTB
-#define LED_BIT  PB5
+#define LED_DDR  DDRB           // To nie wydaje się żeby
+#define LED_PORT PORTB          // Miało jakiekolwiek
+#define LED_BIT  PB5            // istotne funkcje. Ale niech zostanie.
 
 // ====== KODY PILOTA (wpiszesz po podglądzie w UART) ======
 #define CMD_FORWARD   0x40
