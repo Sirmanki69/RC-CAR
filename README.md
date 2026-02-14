@@ -65,7 +65,7 @@ OUT → D2
 
 ### Co jak nie zna się własnych komend pilota?
 Wtedy należy:
-1. Włączyć UART
+1. Ustanowić połączenie na porcie szeregowym
 2. Włączyć program
 3. Otworzyć `Serial Monitor / PuTTY` na porcie `115200`
 4. Naciskać przyciski pilota
