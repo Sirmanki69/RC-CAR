@@ -54,7 +54,7 @@ if (f.command == CMD_FORWARD) {
 ```C
 ...( +SPEED_PERCENT, +SPEED_PERCENT * 0.95 );
 ```
-To zmniejszy siłę skrętu np. w prawo
+To np. zmniejszy siłę silniczków po prawej stronie.
 
 ## IR
 **Sygnał IR od pilota jest obsługiwany protokołem** `NEC infrared`
