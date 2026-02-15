@@ -63,7 +63,7 @@ OUT → D2
 - Definicje komend pilota znajdują się w `main.c`. Należy je dopasować do swojego modelu pilota
 - Program wypisuje szeregowo odebrane komendy
 
-### Co jak nie zna się własnych komend pilota?
+### <a id="idk_subsection">Co jak nie zna się własnych komend pilota?</a>
 Wtedy należy:
 1. Podłączyć płytkę do komputera (USB)
 2. Otworzyć `Serial Monitor / PuTTY` na porcie `115200`
