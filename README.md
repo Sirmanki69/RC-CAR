@@ -18,11 +18,13 @@ Silniki autka są sterowane Mostkami H.
 
 Każdy mostek działa na PWM i kontroluje swój zestaw silników.
 - Kontrola przedniego i tylnego rzędu kół jest taka sama w obu mostkach. Kontrola lewej i prawej kolumny kół jest niezależna między nimi.
+> Ważne: dla jednej strony auta nie ustawiaj naraz `FWD` i `REV` > 0 (ryzyko hamowania / duże prądy / zwarcie w niektórych mostkach).
 
-### BARDZO WAŻNE
-musi być wspólna masa dla:
-`**GND Arduino** ↔ **GND mostków** ↔ **GND zasilania silników**`
+### `BARDZO WAŻNE`
+- musi być wspólna masa dla:
+``GND Arduino ↔ GND mostków ↔ GND Zasilania Silników``
 
+- dla jednej strony auta nie ustawiaj naraz `FWD` i `REV` > 0 (ryzyko hamowania / duże prądy / zwarcie w niektórych mostkach).
 ## Zasilanie
 Autko ma w zamyśle być zasilane z BMS ( 18650 Li-Ion x 4 )
 
@@ -46,7 +48,8 @@ MOTOR_RIGHT_INVERT = 1
 
 ### Autko ściąga w bok?
 Jeżeli autko ściąga na bok, to można ustawić\
-`right = right * 0.98`\
+`right = right * 0.98`
+
 To zmniejszy siłę skrętu np. w prawo
 
 ## IR
