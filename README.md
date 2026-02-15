@@ -103,11 +103,3 @@ Kod jest napisany modularnie i wszystkie ważne wartości są zamknięte w defin
 ```C
     git update-index --skip-worktree .\.vscode\c_cpp_properties.json
 ```
-
-dokumentacja technicza:
-- schemat polaczen z kicada(discord UMG)
-- opis zasilania plytki i mostkow(mostki z BMS'a, plytka prawdopodobnie z LM7805 na output 5V[żydyzm], enable na mostkach 5V z plytki/LM7805, IR NEC reciever 5V pullup(na schemacie))
-- polaczenie mas(BMS z arduino) przez 220ohm resistor
-- rozpis elementow - uproszczony datasheet(VS1838 - IR NEC, HW-039 IBT_2 - M mostek H, ardunio nano/uno r3, BMS na 4 akumulatory Li-Ion 18650, 2x deceleration brushed DC motor 4-6V)
-- jeszcze raz wspomniec o wypelnieniu pwm'a - silniczki nie wytrzymaja napiecia zasilajacego mostek H, wiec wypelnienie sygnalu sterujecego jest odpowiednio mniejsze zeby uzyskac na silniczkach ~5V)
-- bedzie git :D
