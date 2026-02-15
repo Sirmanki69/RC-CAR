@@ -46,9 +46,14 @@ MOTOR_RIGHT_INVERT = 1u
 ```
 
 ### Autko ściąga w bok?
-Jeżeli autko ściąga na bok, to można ustawić\
-`right = right * 0.98`
-
+Jeżeli autko ściąga na bok, to można ustawić
+```C
+if (f.command == CMD_FORWARD) {
+  motor_set_target(+SPEED_PERCENT, +SPEED_PERCENT);
+```
+```C
+...( +SPEED_PERCENT, +SPEED_PERCENT * 0.95 );
+```
 To zmniejszy siłę skrętu np. w prawo
 
 ## IR
