@@ -18,7 +18,6 @@ Silniki autka są sterowane Mostkami H.
 
 Każdy mostek działa na PWM i kontroluje swój zestaw silników.
 - Kontrola przedniego i tylnego rzędu kół jest taka sama w obu mostkach. Kontrola lewej i prawej kolumny kół jest niezależna między nimi.
-> Ważne: dla jednej strony auta nie ustawiaj naraz `FWD` i `REV` > 0 (ryzyko hamowania / duże prądy / zwarcie w niektórych mostkach).
 
 ## BARDZO WAŻNE
 - musi być wspólna masa dla:
