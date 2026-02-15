@@ -8,9 +8,9 @@
 #include "motor_control.h"
 
 // ====== PIN LED (Arduino D13) ======
-#define LED_DDR  DDRB           // To nie wydaje się żeby
-#define LED_PORT PORTB          // Miało jakiekolwiek
-#define LED_BIT  PB5            // istotne funkcje. Ale niech zostanie.
+#define LED_DDR  DDRB           // Has no usable purpose
+#define LED_PORT PORTB          // its a remnant
+#define LED_BIT  PB5            // yet fixing the code after deletion of that LED is hard
 
 // ====== KODY PILOTA (wpiszesz po podglądzie w UART) ======
 #define CMD_FORWARD   0x40
