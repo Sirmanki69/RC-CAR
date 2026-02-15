@@ -39,10 +39,10 @@ Autko jest zdalnie sterowane pilotem do telewizora
 ### Autko jedzie "tył na przód" ?
 Szybkie rozwiązanie na to jest w pliku `motor_control.h`
 
-Należy ustawić wartość `1` zmiennym:
+Należy ustawić wartość `1u` zmiennym:
 ```C
-MOTOR_LEFT_INVERT = 1
-MOTOR_RIGHT_INVERT = 1
+MOTOR_LEFT_INVERT = 1u
+MOTOR_RIGHT_INVERT = 1u
 ```
 
 ### Autko ściąga w bok?
