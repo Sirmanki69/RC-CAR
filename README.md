@@ -103,3 +103,4 @@ Kod jest napisany modularnie i wszystkie ważne wartości są zamknięte w defin
 ```C
     git update-index --skip-worktree .\.vscode\c_cpp_properties.json
 ```
+###### _© 2026 Polskie Zakłady Paździerzowe & Skirba, Inc. | Wszelkie prawa zastrzeżone_
