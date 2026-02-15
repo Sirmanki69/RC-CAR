@@ -31,7 +31,7 @@ Autko ma w zamyśle być zasilane z BMS ( 13400 Li-Ion x 4  = 16V~)
 Silniki 4-6 V są zasilane 5V RMS z Mostków.
 
 Mostki H 6-27 V są zasilane z lm7812
-- Mostki sterowane są PWM'em o wypełnieniu `35%` by z 16V~ otrzymać 5V RMS, które zasila silniki.
+- Mostki sterowane są PWM'em o wypełnieniu `50%` by z 12V~ otrzymać ~5V RMS, które zasila silniki.
 
 ## Sterowanie
 Autko jest zdalnie sterowane pilotem do telewizora
