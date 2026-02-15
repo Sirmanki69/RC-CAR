@@ -26,7 +26,7 @@ Każdy mostek działa na PWM i kontroluje swój zestaw silników.
 ``GND Arduino ↔ GND mostków ↔ GND Zasilania Silników``
 
 ## Zasilanie
-Autko ma w zamyśle być zasilane z BMS ( 18650 Li-Ion x 4 )
+Autko ma w zamyśle być zasilane z BMS ( 13400 Li-Ion x 4 )
 
 Silniki 4-6 V są zasilane 5V RMS z Mostków.
 
