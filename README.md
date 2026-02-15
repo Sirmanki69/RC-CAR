@@ -28,9 +28,9 @@ Każdy mostek działa na PWM i kontroluje swój zestaw silników.
 ## Zasilanie
 Autko ma w zamyśle być zasilane z BMS ( 18650 Li-Ion x 4 )
 
-Silniki 4 - 6 V
+Silniki 4-6 V są zasilane 5V RMS z Mostków.
 
-Mostek H 6 - 27 V
+Mostki H 6-27 V są zasilane 16~V 
 - Mostek H jest bezpośrednio zasilony z BMS'a ( ~16V )
   - Sterowany jest PWM'em o wypełnieniu `35%` by z 16V otrzymać 5V RMS, które zasila silniki.
 
