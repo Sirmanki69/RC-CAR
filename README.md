@@ -7,6 +7,7 @@ Zdalnie sterowane autko
 Bazą projektu jest `Arduino Nano` (lub `uno`, `r3`) / `ATmega328p`.
 
 ## Silniki
+### Projekt wymaga silników typu `brushed / szczotkowych`
 Silniki autka są sterowane Mostkami H.
 - Do kontroli 2 mostków **H** (1 mostek na stronę) Wykorzystuje się `Timer 1` i `Timer 2` 
 - **Lewa strona** `Timer1`
